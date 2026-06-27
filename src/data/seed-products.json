@@ -1,0 +1,2059 @@
+[
+  {
+    "name": "Nebula X Gaming PC",
+    "slug": "nebula-x-gaming-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 32990000,
+    "stock": 7,
+    "description": "Bộ PC lắp sẵn cho game AAA, stream và làm việc hiệu năng cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "AMD Ryzen 7 7800X3D" },
+      { "label": "GPU", "value": "RTX 4070 Super 12GB" },
+      { "label": "RAM", "value": "32GB DDR5 6000MHz" },
+      { "label": "SSD", "value": "NVMe 1TB Gen4" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "ASUS ROG Strix G16",
+    "slug": "asus-rog-strix-g16",
+    "category": "Laptop",
+    "brand": "ASUS",
+    "price": 38990000,
+    "stock": 12,
+    "description": "Laptop gaming màn hình 165Hz dành cho học tập, code và chiến game.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i7-14650HX" },
+      { "label": "GPU", "value": "RTX 4060 8GB" },
+      { "label": "RAM", "value": "16GB DDR5" },
+      { "label": "Màn hình", "value": "16 inch 2.5K 165Hz" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "MSI RTX 4070 Super Gaming X Slim",
+    "slug": "msi-rtx-4070-super-gaming-x-slim",
+    "category": "GPU",
+    "brand": "MSI",
+    "price": 18990000,
+    "stock": 9,
+    "description": "Card đồ họa mạnh cho gaming 2K, render video và làm việc sáng tạo.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "12GB GDDR6X" },
+      { "label": "Bus", "value": "192-bit" },
+      { "label": "Nguồn đề nghị", "value": "750W" },
+      { "label": "Chuẩn giao tiếp", "value": "PCIe 4.0" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "AMD Ryzen 7 7800X3D",
+    "slug": "amd-ryzen-7-7800x3d",
+    "category": "CPU",
+    "brand": "AMD",
+    "price": 9890000,
+    "stock": 20,
+    "description": "CPU gaming rất được ưa chuộng cho nền tảng AM5 nhờ hiệu năng cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân / luồng", "value": "8 nhân / 16 luồng" },
+      { "label": "Xung boost", "value": "Tối đa 5.0GHz" },
+      { "label": "Socket", "value": "AM5" },
+      { "label": "TDP", "value": "120W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Gigabyte B650 Aorus Elite AX",
+    "slug": "gigabyte-b650-aorus-elite-ax",
+    "category": "Mainboard",
+    "brand": "Gigabyte",
+    "price": 5790000,
+    "stock": 14,
+    "description": "Mainboard AM5 có WiFi, dễ build cho gaming PC đời mới.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "AM5" },
+      { "label": "RAM", "value": "DDR5" },
+      { "label": "Kết nối", "value": "WiFi 6E và 2.5GbE LAN" },
+      { "label": "Lưu trữ", "value": "3 khe M.2 NVMe" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Samsung 990 Pro 2TB",
+    "slug": "samsung-990-pro-2tb",
+    "category": "SSD",
+    "brand": "Samsung",
+    "price": 4290000,
+    "stock": 25,
+    "description": "SSD NVMe tốc độ cao cho game nặng, dự án code lớn và dựng video.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4 x4" },
+      { "label": "Tốc độ đọc", "value": "7450 MB/s" },
+      { "label": "Tốc độ ghi", "value": "6900 MB/s" },
+      { "label": "Dung lượng", "value": "2TB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Corsair RM850e",
+    "slug": "corsair-rm850e",
+    "category": "Nguồn",
+    "brand": "Corsair",
+    "price": 3190000,
+    "stock": 11,
+    "description": "Nguồn 850W chuẩn Gold phù hợp cho cấu hình RTX 4070 Super trở lên.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "850W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Cáp", "value": "Full modular" },
+      { "label": "Chuẩn", "value": "ATX 3.0" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "LG UltraGear 27GR75Q",
+    "slug": "lg-ultragear-27gr75q",
+    "category": "Màn hình",
+    "brand": "LG",
+    "price": 6890000,
+    "stock": 8,
+    "description": "Màn hình gaming 27 inch phù hợp cho FPS, MOBA và cả setup coder.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "27 inch" },
+      { "label": "Độ phân giải", "value": "2560 x 1440" },
+      { "label": "Tần số quét", "value": "165Hz" },
+      { "label": "Tấm nền", "value": "IPS" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Aurora R5 Gaming PC",
+    "slug": "aurora-r5-gaming-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 21990000,
+    "stock": 10,
+    "description": "Bộ PC gaming tầm trung cho eSports, học tập và làm việc hằng ngày.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "AMD Ryzen 5 7500F" },
+      { "label": "GPU", "value": "RTX 4060 8GB" },
+      { "label": "RAM", "value": "16GB DDR5" },
+      { "label": "SSD", "value": "NVMe 1TB" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Titan R7 Gaming PC",
+    "slug": "titan-r7-gaming-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 42990000,
+    "stock": 5,
+    "description": "Cấu hình cao cấp cho game 2K, stream và render nội dung sáng tạo.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "AMD Ryzen 7 7700" },
+      { "label": "GPU", "value": "RTX 4070 Ti Super 16GB" },
+      { "label": "RAM", "value": "32GB DDR5" },
+      { "label": "SSD", "value": "NVMe 2TB Gen4" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Nova Core i5 Gaming PC",
+    "slug": "nova-core-i5-gaming-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 17990000,
+    "stock": 15,
+    "description": "PC phổ thông dễ nâng cấp, phù hợp cho học sinh, sinh viên và game online.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i5-14400F" },
+      { "label": "GPU", "value": "RTX 3050 6GB" },
+      { "label": "RAM", "value": "16GB DDR4" },
+      { "label": "SSD", "value": "NVMe 512GB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Eclipse RTX 4060 Gaming PC",
+    "slug": "eclipse-rtx4060-gaming-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 24490000,
+    "stock": 9,
+    "description": "Dàn PC cân bằng giữa giá và hiệu năng cho gaming Full HD tốc độ cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i5-13400F" },
+      { "label": "GPU", "value": "RTX 4060 Ti 8GB" },
+      { "label": "RAM", "value": "32GB DDR4" },
+      { "label": "Nguồn", "value": "650W Bronze" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Prism White Gaming PC",
+    "slug": "prism-white-gaming-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 28990000,
+    "stock": 6,
+    "description": "Bộ PC tông trắng dành cho góc setup gọn đẹp và hiệu năng ổn định.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "AMD Ryzen 5 7600" },
+      { "label": "GPU", "value": "RTX 4060 Ti 8GB White" },
+      { "label": "RAM", "value": "32GB DDR5 RGB" },
+      { "label": "Case", "value": "Mid tower kính cường lực" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Obsidian R9 Workstation PC",
+    "slug": "obsidian-r9-workstation-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 65990000,
+    "stock": 3,
+    "description": "Cấu hình mạnh cho dựng phim, 3D, AI nhẹ và chơi game ở độ phân giải cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "AMD Ryzen 9 7900X" },
+      { "label": "GPU", "value": "RTX 4080 Super 16GB" },
+      { "label": "RAM", "value": "64GB DDR5" },
+      { "label": "SSD", "value": "NVMe 2TB Gen4" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Storm Mini ITX Gaming PC",
+    "slug": "storm-mini-itx-gaming-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 33990000,
+    "stock": 4,
+    "description": "PC nhỏ gọn cho bàn làm việc tối giản nhưng vẫn đủ sức chơi game nặng.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "AMD Ryzen 7 7700" },
+      { "label": "GPU", "value": "RTX 4070 12GB" },
+      { "label": "RAM", "value": "32GB DDR5" },
+      { "label": "Case", "value": "Mini ITX airflow" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Horizon Streamer PC",
+    "slug": "horizon-streamer-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 37990000,
+    "stock": 7,
+    "description": "PC tối ưu cho vừa chơi vừa livestream với encoder GPU hiện đại.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i7-14700F" },
+      { "label": "GPU", "value": "RTX 4070 Super 12GB" },
+      { "label": "RAM", "value": "32GB DDR5" },
+      { "label": "Tản nhiệt", "value": "AIO 240mm" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Vector eSports PC",
+    "slug": "vector-esports-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 14990000,
+    "stock": 18,
+    "description": "Cấu hình tiết kiệm cho Valorant, CS2, League of Legends và học online.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i3-13100F" },
+      { "label": "GPU", "value": "GTX 1650 4GB" },
+      { "label": "RAM", "value": "16GB DDR4" },
+      { "label": "SSD", "value": "512GB NVMe" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Quantum Ultra Gaming PC",
+    "slug": "quantum-ultra-gaming-pc",
+    "category": "Gaming PC",
+    "brand": "NovaGear Build",
+    "price": 79990000,
+    "stock": 2,
+    "description": "Dàn máy cao cấp cho 4K gaming, render nặng và không gian setup flagship.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i9-14900K" },
+      { "label": "GPU", "value": "RTX 4090 24GB" },
+      { "label": "RAM", "value": "64GB DDR5" },
+      { "label": "Nguồn", "value": "1000W Gold" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Lenovo Legion 5 Pro 16",
+    "slug": "lenovo-legion-5-pro-16",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "price": 35990000,
+    "stock": 8,
+    "description": "Laptop gaming màn hình 16 inch sắc nét cho game thủ và creator.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "AMD Ryzen 7 7745HX" },
+      { "label": "GPU", "value": "RTX 4060 8GB" },
+      { "label": "RAM", "value": "16GB DDR5" },
+      { "label": "Màn hình", "value": "16 inch 2.5K 165Hz" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Acer Predator Helios Neo 16",
+    "slug": "acer-predator-helios-neo-16",
+    "category": "Laptop",
+    "brand": "Acer",
+    "price": 32990000,
+    "stock": 11,
+    "description": "Laptop gaming hiệu năng cao với tản nhiệt tốt cho game và đồ họa.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i7-14650HX" },
+      { "label": "GPU", "value": "RTX 4060 8GB" },
+      { "label": "RAM", "value": "16GB DDR5" },
+      { "label": "SSD", "value": "1TB NVMe" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Dell G15 5530",
+    "slug": "dell-g15-5530",
+    "category": "Laptop",
+    "brand": "Dell",
+    "price": 24990000,
+    "stock": 14,
+    "description": "Laptop gaming bền bỉ cho học tập, làm việc và giải trí sau giờ học.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i5-13450HX" },
+      { "label": "GPU", "value": "RTX 3050 6GB" },
+      { "label": "RAM", "value": "16GB DDR5" },
+      { "label": "Màn hình", "value": "15.6 inch FHD 120Hz" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "HP Victus 16 RTX 4050",
+    "slug": "hp-victus-16-rtx4050",
+    "category": "Laptop",
+    "brand": "HP",
+    "price": 22990000,
+    "stock": 16,
+    "description": "Laptop gaming dễ tiếp cận cho sinh viên cần máy mạnh và màn hình lớn.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i5-13500H" },
+      { "label": "GPU", "value": "RTX 4050 6GB" },
+      { "label": "RAM", "value": "16GB DDR5" },
+      { "label": "SSD", "value": "512GB NVMe" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASUS TUF Gaming A15",
+    "slug": "asus-tuf-gaming-a15",
+    "category": "Laptop",
+    "brand": "ASUS",
+    "price": 26990000,
+    "stock": 10,
+    "description": "Laptop gaming AMD cân bằng giữa hiệu năng, pin và độ bền.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "AMD Ryzen 7 7735HS" },
+      { "label": "GPU", "value": "RTX 4060 8GB" },
+      { "label": "RAM", "value": "16GB DDR5" },
+      { "label": "Màn hình", "value": "15.6 inch FHD 144Hz" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "MSI Katana 15 B13V",
+    "slug": "msi-katana-15-b13v",
+    "category": "Laptop",
+    "brand": "MSI",
+    "price": 25990000,
+    "stock": 9,
+    "description": "Laptop gaming thiết kế gọn, phù hợp cho game online và đồ họa cơ bản.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i7-13620H" },
+      { "label": "GPU", "value": "RTX 4050 6GB" },
+      { "label": "RAM", "value": "16GB DDR5" },
+      { "label": "SSD", "value": "1TB NVMe" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Gigabyte G6X",
+    "slug": "gigabyte-g6x",
+    "category": "Laptop",
+    "brand": "Gigabyte",
+    "price": 29990000,
+    "stock": 7,
+    "description": "Laptop gaming 16 inch dành cho người cần nhiều không gian hiển thị.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i7-13650HX" },
+      { "label": "GPU", "value": "RTX 4060 8GB" },
+      { "label": "RAM", "value": "16GB DDR5" },
+      { "label": "Màn hình", "value": "16 inch 165Hz" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Razer Blade 14 Ryzen",
+    "slug": "razer-blade-14-ryzen",
+    "category": "Laptop",
+    "brand": "Razer",
+    "price": 55990000,
+    "stock": 4,
+    "description": "Laptop gaming mỏng nhẹ cao cấp cho người cần hiệu năng trong thân máy nhỏ.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "AMD Ryzen 9 7940HS" },
+      { "label": "GPU", "value": "RTX 4070 8GB" },
+      { "label": "RAM", "value": "32GB DDR5" },
+      { "label": "Màn hình", "value": "14 inch QHD+ 240Hz" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "ASUS Vivobook Pro 15 OLED",
+    "slug": "asus-vivobook-pro-15-oled",
+    "category": "Laptop",
+    "brand": "ASUS",
+    "price": 31990000,
+    "stock": 12,
+    "description": "Laptop màn hình OLED cho thiết kế, học tập và làm nội dung sáng tạo.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core Ultra 7" },
+      { "label": "GPU", "value": "RTX 4050 6GB" },
+      { "label": "RAM", "value": "16GB" },
+      { "label": "Màn hình", "value": "15.6 inch OLED 2.8K" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "MacBook Pro 14 M3 Pro",
+    "slug": "macbook-pro-14-m3-pro",
+    "category": "Laptop",
+    "brand": "Apple",
+    "price": 51990000,
+    "stock": 6,
+    "description": "Laptop cao cấp cho lập trình, thiết kế và dựng video trong hệ sinh thái Apple.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chip", "value": "Apple M3 Pro" },
+      { "label": "RAM", "value": "18GB unified memory" },
+      { "label": "SSD", "value": "512GB" },
+      { "label": "Màn hình", "value": "14.2 inch Liquid Retina XDR" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "ASUS Dual RTX 4060 OC 8GB",
+    "slug": "asus-dual-rtx-4060-oc-8gb",
+    "category": "GPU",
+    "brand": "ASUS",
+    "price": 8290000,
+    "stock": 18,
+    "description": "Card đồ họa tiết kiệm điện cho gaming Full HD và nâng cấp PC phổ thông.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "8GB GDDR6" },
+      { "label": "Bus", "value": "128-bit" },
+      { "label": "Nguồn đề nghị", "value": "550W" },
+      { "label": "Chuẩn", "value": "PCIe 4.0" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Gigabyte RTX 4060 Ti Eagle 8GB",
+    "slug": "gigabyte-rtx-4060-ti-eagle-8gb",
+    "category": "GPU",
+    "brand": "Gigabyte",
+    "price": 10990000,
+    "stock": 13,
+    "description": "GPU phù hợp cho eSports tốc độ cao và game AAA ở Full HD.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "8GB GDDR6" },
+      { "label": "Bus", "value": "128-bit" },
+      { "label": "Tản nhiệt", "value": "3 quạt" },
+      { "label": "Nguồn đề nghị", "value": "650W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Zotac RTX 4070 Twin Edge 12GB",
+    "slug": "zotac-rtx-4070-twin-edge-12gb",
+    "category": "GPU",
+    "brand": "Zotac",
+    "price": 15990000,
+    "stock": 8,
+    "description": "Card đồ họa nhỏ gọn cho gaming 2K trong các case mid tower.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "12GB GDDR6X" },
+      { "label": "Bus", "value": "192-bit" },
+      { "label": "Tản nhiệt", "value": "Dual fan" },
+      { "label": "Nguồn đề nghị", "value": "650W" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "ASRock Radeon RX 7600 Challenger",
+    "slug": "asrock-radeon-rx-7600-challenger",
+    "category": "GPU",
+    "brand": "ASRock",
+    "price": 6990000,
+    "stock": 17,
+    "description": "GPU AMD tầm trung cho gaming Full HD và các bộ PC tiết kiệm.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "8GB GDDR6" },
+      { "label": "Bus", "value": "128-bit" },
+      { "label": "Chuẩn", "value": "PCIe 4.0" },
+      { "label": "Nguồn đề nghị", "value": "550W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Sapphire Radeon RX 7800 XT Pulse",
+    "slug": "sapphire-radeon-rx-7800-xt-pulse",
+    "category": "GPU",
+    "brand": "Sapphire",
+    "price": 13990000,
+    "stock": 10,
+    "description": "GPU AMD mạnh cho gaming 2K với dung lượng VRAM rộng rãi.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "16GB GDDR6" },
+      { "label": "Bus", "value": "256-bit" },
+      { "label": "Tản nhiệt", "value": "Dual fan" },
+      { "label": "Nguồn đề nghị", "value": "700W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "MSI RTX 4080 Super Ventus 16GB",
+    "slug": "msi-rtx-4080-super-ventus-16gb",
+    "category": "GPU",
+    "brand": "MSI",
+    "price": 30990000,
+    "stock": 5,
+    "description": "Card đồ họa cao cấp cho gaming 4K, dựng phim và render GPU.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "16GB GDDR6X" },
+      { "label": "Bus", "value": "256-bit" },
+      { "label": "Tản nhiệt", "value": "3 quạt" },
+      { "label": "Nguồn đề nghị", "value": "850W" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Gigabyte RTX 4070 Ti Super Windforce",
+    "slug": "gigabyte-rtx-4070-ti-super-windforce",
+    "category": "GPU",
+    "brand": "Gigabyte",
+    "price": 24990000,
+    "stock": 6,
+    "description": "GPU mạnh cho game 2K/4K và các workflow sáng tạo cần VRAM 16GB.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "16GB GDDR6X" },
+      { "label": "Bus", "value": "256-bit" },
+      { "label": "Tản nhiệt", "value": "Windforce 3X" },
+      { "label": "Nguồn đề nghị", "value": "750W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASUS TUF Radeon RX 7900 XT",
+    "slug": "asus-tuf-radeon-rx-7900-xt",
+    "category": "GPU",
+    "brand": "ASUS",
+    "price": 22990000,
+    "stock": 4,
+    "description": "GPU AMD cao cấp cho người cần VRAM lớn và hiệu năng raster mạnh.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "20GB GDDR6" },
+      { "label": "Bus", "value": "320-bit" },
+      { "label": "Tản nhiệt", "value": "Triple fan" },
+      { "label": "Nguồn đề nghị", "value": "800W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "GALAX RTX 3050 EX 6GB",
+    "slug": "galax-rtx-3050-ex-6gb",
+    "category": "GPU",
+    "brand": "GALAX",
+    "price": 4590000,
+    "stock": 21,
+    "description": "Card đồ họa entry-level cho nâng cấp máy văn phòng thành máy chơi game nhẹ.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "6GB GDDR6" },
+      { "label": "Bus", "value": "96-bit" },
+      { "label": "Tản nhiệt", "value": "Dual fan" },
+      { "label": "Nguồn đề nghị", "value": "450W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Intel Arc A770 16GB",
+    "slug": "intel-arc-a770-16gb",
+    "category": "GPU",
+    "brand": "Intel",
+    "price": 8990000,
+    "stock": 7,
+    "description": "GPU Intel có VRAM lớn cho người muốn thử hệ sinh thái Arc và encoder AV1.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "VRAM", "value": "16GB GDDR6" },
+      { "label": "Bus", "value": "256-bit" },
+      { "label": "Encoder", "value": "AV1" },
+      { "label": "Chuẩn", "value": "PCIe 4.0" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Intel Core i5-14400F",
+    "slug": "intel-core-i5-14400f",
+    "category": "CPU",
+    "brand": "Intel",
+    "price": 4890000,
+    "stock": 26,
+    "description": "CPU phổ thông mạnh cho gaming Full HD và các cấu hình có card rời.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân / luồng", "value": "10 nhân / 16 luồng" },
+      { "label": "Xung boost", "value": "Tối đa 4.7GHz" },
+      { "label": "Socket", "value": "LGA1700" },
+      { "label": "iGPU", "value": "Không" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Intel Core i7-14700K",
+    "slug": "intel-core-i7-14700k",
+    "category": "CPU",
+    "brand": "Intel",
+    "price": 10990000,
+    "stock": 12,
+    "description": "CPU hiệu năng cao cho gaming, stream và xử lý đa nhiệm nặng.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân / luồng", "value": "20 nhân / 28 luồng" },
+      { "label": "Xung boost", "value": "Tối đa 5.6GHz" },
+      { "label": "Socket", "value": "LGA1700" },
+      { "label": "TDP", "value": "125W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Intel Core i9-14900K",
+    "slug": "intel-core-i9-14900k",
+    "category": "CPU",
+    "brand": "Intel",
+    "price": 14990000,
+    "stock": 8,
+    "description": "CPU flagship cho cấu hình cao cấp cần xung nhịp mạnh và nhiều nhân.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân / luồng", "value": "24 nhân / 32 luồng" },
+      { "label": "Xung boost", "value": "Tối đa 6.0GHz" },
+      { "label": "Socket", "value": "LGA1700" },
+      { "label": "TDP", "value": "125W" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "AMD Ryzen 5 7600",
+    "slug": "amd-ryzen-5-7600",
+    "category": "CPU",
+    "brand": "AMD",
+    "price": 5190000,
+    "stock": 22,
+    "description": "CPU AM5 tiết kiệm điện, dễ build và đủ mạnh cho gaming phổ thông.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân / luồng", "value": "6 nhân / 12 luồng" },
+      { "label": "Xung boost", "value": "Tối đa 5.1GHz" },
+      { "label": "Socket", "value": "AM5" },
+      { "label": "TDP", "value": "65W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "AMD Ryzen 5 7500F",
+    "slug": "amd-ryzen-5-7500f",
+    "category": "CPU",
+    "brand": "AMD",
+    "price": 3990000,
+    "stock": 30,
+    "description": "CPU AM5 giá tốt cho các bộ PC có card đồ họa rời.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân / luồng", "value": "6 nhân / 12 luồng" },
+      { "label": "Xung boost", "value": "Tối đa 5.0GHz" },
+      { "label": "Socket", "value": "AM5" },
+      { "label": "iGPU", "value": "Không" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "AMD Ryzen 7 9700X",
+    "slug": "amd-ryzen-7-9700x",
+    "category": "CPU",
+    "brand": "AMD",
+    "price": 8990000,
+    "stock": 13,
+    "description": "CPU 8 nhân cho gaming, code và công việc sáng tạo cần hiệu năng đơn nhân tốt.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân / luồng", "value": "8 nhân / 16 luồng" },
+      { "label": "Xung boost", "value": "Tối đa 5.5GHz" },
+      { "label": "Socket", "value": "AM5" },
+      { "label": "TDP", "value": "65W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "AMD Ryzen 9 7900X",
+    "slug": "amd-ryzen-9-7900x",
+    "category": "CPU",
+    "brand": "AMD",
+    "price": 10990000,
+    "stock": 10,
+    "description": "CPU nhiều nhân cho workstation nhỏ, stream và xử lý tác vụ song song.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân / luồng", "value": "12 nhân / 24 luồng" },
+      { "label": "Xung boost", "value": "Tối đa 5.6GHz" },
+      { "label": "Socket", "value": "AM5" },
+      { "label": "TDP", "value": "170W" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "AMD Ryzen 9 7950X3D",
+    "slug": "amd-ryzen-9-7950x3d",
+    "category": "CPU",
+    "brand": "AMD",
+    "price": 16990000,
+    "stock": 6,
+    "description": "CPU cao cấp kết hợp hiệu năng gaming và sức mạnh đa nhiệm.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân / luồng", "value": "16 nhân / 32 luồng" },
+      { "label": "Cache", "value": "3D V-Cache" },
+      { "label": "Socket", "value": "AM5" },
+      { "label": "TDP", "value": "120W" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Intel Core Ultra 5 245K",
+    "slug": "intel-core-ultra-5-245k",
+    "category": "CPU",
+    "brand": "Intel",
+    "price": 7990000,
+    "stock": 9,
+    "description": "CPU desktop đời mới cho hệ thống cần hiệu năng tốt và nền tảng mới.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân", "value": "14 nhân" },
+      { "label": "Xung boost", "value": "Tối đa 5.2GHz" },
+      { "label": "Socket", "value": "LGA1851" },
+      { "label": "RAM hỗ trợ", "value": "DDR5" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Intel Core Ultra 7 265K",
+    "slug": "intel-core-ultra-7-265k",
+    "category": "CPU",
+    "brand": "Intel",
+    "price": 10990000,
+    "stock": 8,
+    "description": "CPU cao cấp cho desktop mới, tối ưu cho đa nhiệm và game hiện đại.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Nhân", "value": "20 nhân" },
+      { "label": "Xung boost", "value": "Tối đa 5.5GHz" },
+      { "label": "Socket", "value": "LGA1851" },
+      { "label": "RAM hỗ trợ", "value": "DDR5" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASUS TUF Gaming B650-Plus WiFi",
+    "slug": "asus-tuf-gaming-b650-plus-wifi",
+    "category": "Mainboard",
+    "brand": "ASUS",
+    "price": 4990000,
+    "stock": 16,
+    "description": "Mainboard AM5 bền bỉ, có WiFi và phù hợp cho build gaming lâu dài.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "AM5" },
+      { "label": "Chipset", "value": "B650" },
+      { "label": "RAM", "value": "DDR5" },
+      { "label": "Kết nối", "value": "WiFi 6" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "MSI B650 Tomahawk WiFi",
+    "slug": "msi-b650-tomahawk-wifi",
+    "category": "Mainboard",
+    "brand": "MSI",
+    "price": 5590000,
+    "stock": 11,
+    "description": "Bo mạch chủ AM5 có VRM tốt, hợp với Ryzen 7 và Ryzen 9.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "AM5" },
+      { "label": "Chipset", "value": "B650" },
+      { "label": "RAM", "value": "DDR5" },
+      { "label": "LAN", "value": "2.5GbE" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASRock B650M Pro RS",
+    "slug": "asrock-b650m-pro-rs",
+    "category": "Mainboard",
+    "brand": "ASRock",
+    "price": 3790000,
+    "stock": 20,
+    "description": "Mainboard mATX AM5 giá tốt cho cấu hình nhỏ gọn và dễ nâng cấp.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "AM5" },
+      { "label": "Form factor", "value": "mATX" },
+      { "label": "RAM", "value": "DDR5" },
+      { "label": "M.2", "value": "2 khe NVMe" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASUS Prime B760M-A WiFi D4",
+    "slug": "asus-prime-b760m-a-wifi-d4",
+    "category": "Mainboard",
+    "brand": "ASUS",
+    "price": 3490000,
+    "stock": 18,
+    "description": "Mainboard Intel DDR4 tiết kiệm cho các cấu hình Core i5 phổ thông.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "LGA1700" },
+      { "label": "Chipset", "value": "B760" },
+      { "label": "RAM", "value": "DDR4" },
+      { "label": "Kết nối", "value": "WiFi" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Gigabyte B760M Gaming X DDR4",
+    "slug": "gigabyte-b760m-gaming-x-ddr4",
+    "category": "Mainboard",
+    "brand": "Gigabyte",
+    "price": 3290000,
+    "stock": 15,
+    "description": "Bo mạch chủ Intel mATX cho build gaming DDR4 chi phí hợp lý.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "LGA1700" },
+      { "label": "Chipset", "value": "B760" },
+      { "label": "RAM", "value": "DDR4" },
+      { "label": "M.2", "value": "2 khe NVMe" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "MSI PRO Z790-A WiFi",
+    "slug": "msi-pro-z790-a-wifi",
+    "category": "Mainboard",
+    "brand": "MSI",
+    "price": 6990000,
+    "stock": 9,
+    "description": "Mainboard Z790 cho CPU Intel cao cấp, nhiều cổng kết nối và WiFi.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "LGA1700" },
+      { "label": "Chipset", "value": "Z790" },
+      { "label": "RAM", "value": "DDR5" },
+      { "label": "M.2", "value": "4 khe NVMe" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASUS ROG Strix Z790-E Gaming WiFi",
+    "slug": "asus-rog-strix-z790-e-gaming-wifi",
+    "category": "Mainboard",
+    "brand": "ASUS",
+    "price": 11990000,
+    "stock": 5,
+    "description": "Mainboard cao cấp cho build Intel flagship với nhiều khe mở rộng.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "LGA1700" },
+      { "label": "Chipset", "value": "Z790" },
+      { "label": "RAM", "value": "DDR5" },
+      { "label": "Kết nối", "value": "WiFi 6E" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Gigabyte X670 Aorus Elite AX",
+    "slug": "gigabyte-x670-aorus-elite-ax",
+    "category": "Mainboard",
+    "brand": "Gigabyte",
+    "price": 7490000,
+    "stock": 8,
+    "description": "Mainboard AM5 X670 cho hệ thống Ryzen cao cấp và nhiều thiết bị lưu trữ.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "AM5" },
+      { "label": "Chipset", "value": "X670" },
+      { "label": "RAM", "value": "DDR5" },
+      { "label": "Kết nối", "value": "WiFi 6E" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASRock A620M-HDV/M.2+",
+    "slug": "asrock-a620m-hdv-m2-plus",
+    "category": "Mainboard",
+    "brand": "ASRock",
+    "price": 2290000,
+    "stock": 24,
+    "description": "Mainboard AM5 tiết kiệm cho cấu hình văn phòng và gaming cơ bản.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "AM5" },
+      { "label": "Chipset", "value": "A620" },
+      { "label": "RAM", "value": "DDR5" },
+      { "label": "Form factor", "value": "mATX" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "MSI MAG B550 Tomahawk MAX WiFi",
+    "slug": "msi-mag-b550-tomahawk-max-wifi",
+    "category": "Mainboard",
+    "brand": "MSI",
+    "price": 3990000,
+    "stock": 12,
+    "description": "Mainboard AM4 ổn định cho người nâng cấp Ryzen đời trước.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Socket", "value": "AM4" },
+      { "label": "Chipset", "value": "B550" },
+      { "label": "RAM", "value": "DDR4" },
+      { "label": "Kết nối", "value": "WiFi" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "WD Black SN850X 1TB",
+    "slug": "wd-black-sn850x-1tb",
+    "category": "SSD",
+    "brand": "Western Digital",
+    "price": 2490000,
+    "stock": 28,
+    "description": "SSD Gen4 tốc độ cao cho game và hệ điều hành phản hồi nhanh.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4 x4" },
+      { "label": "Dung lượng", "value": "1TB" },
+      { "label": "Đọc tuần tự", "value": "7300 MB/s" },
+      { "label": "Form factor", "value": "M.2 2280" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Kingston NV3 1TB",
+    "slug": "kingston-nv3-1tb",
+    "category": "SSD",
+    "brand": "Kingston",
+    "price": 1590000,
+    "stock": 35,
+    "description": "SSD NVMe giá tốt cho nâng cấp laptop và PC văn phòng.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4" },
+      { "label": "Dung lượng", "value": "1TB" },
+      { "label": "Form factor", "value": "M.2 2280" },
+      { "label": "Bảo hành", "value": "36 tháng" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Crucial T500 2TB",
+    "slug": "crucial-t500-2tb",
+    "category": "SSD",
+    "brand": "Crucial",
+    "price": 3690000,
+    "stock": 18,
+    "description": "SSD Gen4 2TB cho người cần dung lượng lớn và tốc độ cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4 x4" },
+      { "label": "Dung lượng", "value": "2TB" },
+      { "label": "Đọc tuần tự", "value": "7400 MB/s" },
+      { "label": "Form factor", "value": "M.2 2280" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Samsung 980 Pro 1TB",
+    "slug": "samsung-980-pro-1tb",
+    "category": "SSD",
+    "brand": "Samsung",
+    "price": 2390000,
+    "stock": 20,
+    "description": "SSD NVMe bền bỉ cho máy gaming và workstation cá nhân.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4 x4" },
+      { "label": "Dung lượng", "value": "1TB" },
+      { "label": "Đọc tuần tự", "value": "7000 MB/s" },
+      { "label": "Form factor", "value": "M.2 2280" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Lexar NM790 2TB",
+    "slug": "lexar-nm790-2tb",
+    "category": "SSD",
+    "brand": "Lexar",
+    "price": 3290000,
+    "stock": 22,
+    "description": "SSD Gen4 dung lượng lớn cho thư viện game và file dự án.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4 x4" },
+      { "label": "Dung lượng", "value": "2TB" },
+      { "label": "Đọc tuần tự", "value": "7400 MB/s" },
+      { "label": "Form factor", "value": "M.2 2280" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ADATA Legend 960 Max 1TB",
+    "slug": "adata-legend-960-max-1tb",
+    "category": "SSD",
+    "brand": "ADATA",
+    "price": 2190000,
+    "stock": 16,
+    "description": "SSD Gen4 có tản nhiệt đi kèm cho PC gaming hiệu năng cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4 x4" },
+      { "label": "Dung lượng", "value": "1TB" },
+      { "label": "Tản nhiệt", "value": "Có heatsink" },
+      { "label": "Form factor", "value": "M.2 2280" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Seagate FireCuda 530 2TB",
+    "slug": "seagate-firecuda-530-2tb",
+    "category": "SSD",
+    "brand": "Seagate",
+    "price": 4990000,
+    "stock": 10,
+    "description": "SSD cao cấp cho game thủ và creator cần độ bền ghi tốt.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4 x4" },
+      { "label": "Dung lượng", "value": "2TB" },
+      { "label": "Đọc tuần tự", "value": "7300 MB/s" },
+      { "label": "Độ bền", "value": "TBW cao" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Corsair MP600 Core XT 1TB",
+    "slug": "corsair-mp600-core-xt-1tb",
+    "category": "SSD",
+    "brand": "Corsair",
+    "price": 1890000,
+    "stock": 19,
+    "description": "SSD Gen4 giá dễ tiếp cận cho nâng cấp hệ thống gaming.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4 x4" },
+      { "label": "Dung lượng", "value": "1TB" },
+      { "label": "Form factor", "value": "M.2 2280" },
+      { "label": "Bảo hành", "value": "60 tháng" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "TeamGroup MP44L 1TB",
+    "slug": "teamgroup-mp44l-1tb",
+    "category": "SSD",
+    "brand": "TeamGroup",
+    "price": 1690000,
+    "stock": 26,
+    "description": "SSD NVMe cân bằng giữa chi phí, dung lượng và hiệu năng thực tế.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4" },
+      { "label": "Dung lượng", "value": "1TB" },
+      { "label": "Form factor", "value": "M.2 2280" },
+      { "label": "NAND", "value": "3D NAND" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Crucial P3 Plus 4TB",
+    "slug": "crucial-p3-plus-4tb",
+    "category": "SSD",
+    "brand": "Crucial",
+    "price": 5290000,
+    "stock": 9,
+    "description": "SSD dung lượng lớn cho thư viện game, video và dữ liệu cá nhân.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Chuẩn", "value": "PCIe Gen4" },
+      { "label": "Dung lượng", "value": "4TB" },
+      { "label": "Form factor", "value": "M.2 2280" },
+      { "label": "Bảo hành", "value": "60 tháng" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Seasonic Focus GX-750",
+    "slug": "seasonic-focus-gx-750",
+    "category": "Nguồn",
+    "brand": "Seasonic",
+    "price": 2890000,
+    "stock": 14,
+    "description": "Nguồn 750W Gold ổn định cho PC gaming RTX 4060 Ti và RTX 4070.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "750W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Cáp", "value": "Full modular" },
+      { "label": "Bảo hành", "value": "120 tháng" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Cooler Master MWE Gold 750 V2",
+    "slug": "cooler-master-mwe-gold-750-v2",
+    "category": "Nguồn",
+    "brand": "Cooler Master",
+    "price": 2290000,
+    "stock": 20,
+    "description": "Nguồn Gold 750W dễ build cho các cấu hình gaming tầm trung.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "750W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Quạt", "value": "120mm" },
+      { "label": "Cáp", "value": "Semi modular" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "MSI MAG A750GL PCIe5",
+    "slug": "msi-mag-a750gl-pcie5",
+    "category": "Nguồn",
+    "brand": "MSI",
+    "price": 2590000,
+    "stock": 18,
+    "description": "Nguồn ATX 3.0 hỗ trợ đầu cấp nguồn mới cho card đồ họa hiện đại.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "750W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Chuẩn", "value": "ATX 3.0" },
+      { "label": "Cáp", "value": "Full modular" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "DeepCool PN850M",
+    "slug": "deepcool-pn850m",
+    "category": "Nguồn",
+    "brand": "DeepCool",
+    "price": 2990000,
+    "stock": 12,
+    "description": "Nguồn 850W Gold cho cấu hình RTX 4070 Super và Ryzen 7.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "850W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Chuẩn", "value": "ATX 3.1" },
+      { "label": "Cáp", "value": "Full modular" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASUS TUF Gaming 850W Gold",
+    "slug": "asus-tuf-gaming-850w-gold",
+    "category": "Nguồn",
+    "brand": "ASUS",
+    "price": 3490000,
+    "stock": 10,
+    "description": "Nguồn bền bỉ cho dàn PC gaming cần công suất dư và hoạt động yên tĩnh.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "850W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Quạt", "value": "Axial-tech" },
+      { "label": "Cáp", "value": "Full modular" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Thermaltake Toughpower GF A3 850W",
+    "slug": "thermaltake-toughpower-gf-a3-850w",
+    "category": "Nguồn",
+    "brand": "Thermaltake",
+    "price": 3290000,
+    "stock": 11,
+    "description": "Nguồn ATX 3.0 cho card đồ họa đời mới và build gọn dây.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "850W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Chuẩn", "value": "ATX 3.0" },
+      { "label": "Cáp", "value": "Full modular" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "FSP Hydro G Pro 1000W",
+    "slug": "fsp-hydro-g-pro-1000w",
+    "category": "Nguồn",
+    "brand": "FSP",
+    "price": 4590000,
+    "stock": 7,
+    "description": "Nguồn 1000W cho workstation và cấu hình GPU cao cấp.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "1000W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Cáp", "value": "Full modular" },
+      { "label": "Quạt", "value": "135mm" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Corsair RM750x Shift",
+    "slug": "corsair-rm750x-shift",
+    "category": "Nguồn",
+    "brand": "Corsair",
+    "price": 3290000,
+    "stock": 9,
+    "description": "Nguồn modular có cổng cắm bên hông, tiện đi dây cho case hiện đại.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "750W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Thiết kế", "value": "Side modular" },
+      { "label": "Chuẩn", "value": "ATX 3.0" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Xigmatek Minotaur 650W",
+    "slug": "xigmatek-minotaur-650w",
+    "category": "Nguồn",
+    "brand": "Xigmatek",
+    "price": 1390000,
+    "stock": 25,
+    "description": "Nguồn 650W tiết kiệm cho cấu hình phổ thông và card tầm trung.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "650W" },
+      { "label": "Hiệu suất", "value": "80 Plus Bronze" },
+      { "label": "Quạt", "value": "120mm" },
+      { "label": "Cáp", "value": "Fixed cable" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Antec NE850G M",
+    "slug": "antec-ne850g-m",
+    "category": "Nguồn",
+    "brand": "Antec",
+    "price": 2890000,
+    "stock": 13,
+    "description": "Nguồn 850W Gold full modular cho dàn gaming cần độ ổn định cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Công suất", "value": "850W" },
+      { "label": "Hiệu suất", "value": "80 Plus Gold" },
+      { "label": "Cáp", "value": "Full modular" },
+      { "label": "Bảo vệ", "value": "OVP/OPP/SCP" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASUS TUF VG27AQ3A",
+    "slug": "asus-tuf-vg27aq3a",
+    "category": "Màn hình",
+    "brand": "ASUS",
+    "price": 6990000,
+    "stock": 12,
+    "description": "Màn hình gaming 2K tần số quét cao cho FPS và MOBA.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "27 inch" },
+      { "label": "Độ phân giải", "value": "2560 x 1440" },
+      { "label": "Tần số quét", "value": "180Hz" },
+      { "label": "Tấm nền", "value": "IPS" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Dell G2724D",
+    "slug": "dell-g2724d",
+    "category": "Màn hình",
+    "brand": "Dell",
+    "price": 6490000,
+    "stock": 15,
+    "description": "Màn hình 27 inch 2K cân bằng cho gaming và làm việc lâu dài.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "27 inch" },
+      { "label": "Độ phân giải", "value": "2560 x 1440" },
+      { "label": "Tần số quét", "value": "165Hz" },
+      { "label": "Tấm nền", "value": "IPS" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Samsung Odyssey G5 G55C 27",
+    "slug": "samsung-odyssey-g5-g55c-27",
+    "category": "Màn hình",
+    "brand": "Samsung",
+    "price": 5590000,
+    "stock": 10,
+    "description": "Màn hình cong 2K cho trải nghiệm nhập vai khi chơi game và xem phim.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "27 inch" },
+      { "label": "Độ phân giải", "value": "2560 x 1440" },
+      { "label": "Tần số quét", "value": "165Hz" },
+      { "label": "Độ cong", "value": "1000R" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "AOC Q27G3XMN",
+    "slug": "aoc-q27g3xmn",
+    "category": "Màn hình",
+    "brand": "AOC",
+    "price": 7990000,
+    "stock": 7,
+    "description": "Màn hình gaming mini LED cho độ tương phản cao và HDR nổi bật.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "27 inch" },
+      { "label": "Độ phân giải", "value": "2560 x 1440" },
+      { "label": "Tần số quét", "value": "180Hz" },
+      { "label": "Tấm nền", "value": "Mini LED" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "MSI G274QPF-QD",
+    "slug": "msi-g274qpf-qd",
+    "category": "Màn hình",
+    "brand": "MSI",
+    "price": 7290000,
+    "stock": 9,
+    "description": "Màn hình Quantum Dot 2K cho màu sắc rực và chuyển động mượt.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "27 inch" },
+      { "label": "Độ phân giải", "value": "2560 x 1440" },
+      { "label": "Tần số quét", "value": "170Hz" },
+      { "label": "Tấm nền", "value": "Rapid IPS" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Gigabyte M27Q Rev 2",
+    "slug": "gigabyte-m27q-rev-2",
+    "category": "Màn hình",
+    "brand": "Gigabyte",
+    "price": 6690000,
+    "stock": 11,
+    "description": "Màn hình gaming 2K có KVM tiện cho người dùng nhiều thiết bị.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "27 inch" },
+      { "label": "Độ phân giải", "value": "2560 x 1440" },
+      { "label": "Tần số quét", "value": "170Hz" },
+      { "label": "Tính năng", "value": "KVM" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ViewSonic XG2431",
+    "slug": "viewsonic-xg2431",
+    "category": "Màn hình",
+    "brand": "ViewSonic",
+    "price": 5790000,
+    "stock": 13,
+    "description": "Màn hình Full HD 240Hz cho game thủ eSports cần độ mượt cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "24 inch" },
+      { "label": "Độ phân giải", "value": "1920 x 1080" },
+      { "label": "Tần số quét", "value": "240Hz" },
+      { "label": "Tấm nền", "value": "IPS" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "LG UltraGear 24GS60F",
+    "slug": "lg-ultragear-24gs60f",
+    "category": "Màn hình",
+    "brand": "LG",
+    "price": 3990000,
+    "stock": 18,
+    "description": "Màn hình gaming Full HD giá tốt cho setup phổ thông.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "24 inch" },
+      { "label": "Độ phân giải", "value": "1920 x 1080" },
+      { "label": "Tần số quét", "value": "180Hz" },
+      { "label": "Tấm nền", "value": "IPS" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "BenQ MOBIUZ EX2710Q",
+    "slug": "benq-mobiuz-ex2710q",
+    "category": "Màn hình",
+    "brand": "BenQ",
+    "price": 7890000,
+    "stock": 6,
+    "description": "Màn hình 2K có loa tích hợp, phù hợp vừa chơi game vừa giải trí.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "27 inch" },
+      { "label": "Độ phân giải", "value": "2560 x 1440" },
+      { "label": "Tần số quét", "value": "165Hz" },
+      { "label": "Âm thanh", "value": "Loa tích hợp" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Dell UltraSharp U2723QE",
+    "slug": "dell-ultrasharp-u2723qe",
+    "category": "Màn hình",
+    "brand": "Dell",
+    "price": 12990000,
+    "stock": 5,
+    "description": "Màn hình 4K chuyên làm việc, màu sắc đẹp và nhiều cổng kết nối.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Kích thước", "value": "27 inch" },
+      { "label": "Độ phân giải", "value": "3840 x 2160" },
+      { "label": "Tấm nền", "value": "IPS Black" },
+      { "label": "Kết nối", "value": "USB-C hub" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Corsair Vengeance RGB 32GB DDR5 6000",
+    "slug": "corsair-vengeance-rgb-32gb-ddr5-6000",
+    "category": "RAM",
+    "brand": "Corsair",
+    "price": 3290000,
+    "stock": 18,
+    "description": "Kit RAM DDR5 32GB có LED RGB, phù hợp cho PC gaming AM5 và Intel đời mới.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "32GB (2x16GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR5" },
+      { "label": "Bus", "value": "6000MHz" },
+      { "label": "CAS", "value": "CL36" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "G.Skill Trident Z5 Neo RGB 32GB DDR5 6000",
+    "slug": "gskill-trident-z5-neo-rgb-32gb-ddr5-6000",
+    "category": "RAM",
+    "brand": "G.Skill",
+    "price": 3690000,
+    "stock": 12,
+    "description": "RAM DDR5 tối ưu EXPO cho nền tảng AMD Ryzen, hợp build gaming hiệu năng cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "32GB (2x16GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR5" },
+      { "label": "Bus", "value": "6000MHz" },
+      { "label": "Profile", "value": "AMD EXPO" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Kingston Fury Beast 16GB DDR5 5600",
+    "slug": "kingston-fury-beast-16gb-ddr5-5600",
+    "category": "RAM",
+    "brand": "Kingston",
+    "price": 1590000,
+    "stock": 25,
+    "description": "Thanh RAM DDR5 16GB gọn gàng cho cấu hình phổ thông và dễ nâng cấp thêm.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "16GB" },
+      { "label": "Chuẩn RAM", "value": "DDR5" },
+      { "label": "Bus", "value": "5600MHz" },
+      { "label": "Profile", "value": "Intel XMP" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "TeamGroup T-Force Delta RGB 32GB DDR5 6400",
+    "slug": "teamgroup-t-force-delta-rgb-32gb-ddr5-6400",
+    "category": "RAM",
+    "brand": "TeamGroup",
+    "price": 3490000,
+    "stock": 15,
+    "description": "RAM DDR5 RGB tốc độ cao cho dàn PC kính cường lực và hiệu ứng ánh sáng nổi bật.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "32GB (2x16GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR5" },
+      { "label": "Bus", "value": "6400MHz" },
+      { "label": "LED", "value": "RGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Crucial Pro 32GB DDR5 5600",
+    "slug": "crucial-pro-32gb-ddr5-5600",
+    "category": "RAM",
+    "brand": "Crucial",
+    "price": 2790000,
+    "stock": 17,
+    "description": "Kit RAM DDR5 ổn định, ưu tiên độ bền và chi phí hợp lý cho máy làm việc.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "32GB (2x16GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR5" },
+      { "label": "Bus", "value": "5600MHz" },
+      { "label": "Tản nhiệt", "value": "Low profile" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Corsair Vengeance LPX 16GB DDR4 3200",
+    "slug": "corsair-vengeance-lpx-16gb-ddr4-3200",
+    "category": "RAM",
+    "brand": "Corsair",
+    "price": 1090000,
+    "stock": 30,
+    "description": "RAM DDR4 phổ biến cho cấu hình Intel/AMD đời trước, dễ phối với mainboard tầm trung.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "16GB (2x8GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR4" },
+      { "label": "Bus", "value": "3200MHz" },
+      { "label": "CAS", "value": "CL16" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "G.Skill Ripjaws V 32GB DDR4 3600",
+    "slug": "gskill-ripjaws-v-32gb-ddr4-3600",
+    "category": "RAM",
+    "brand": "G.Skill",
+    "price": 1890000,
+    "stock": 20,
+    "description": "Kit RAM DDR4 32GB phù hợp nâng cấp dàn máy đa nhiệm hoặc gaming tiết kiệm.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "32GB (2x16GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR4" },
+      { "label": "Bus", "value": "3600MHz" },
+      { "label": "CAS", "value": "CL18" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Kingston Fury Renegade RGB 32GB DDR5 7200",
+    "slug": "kingston-fury-renegade-rgb-32gb-ddr5-7200",
+    "category": "RAM",
+    "brand": "Kingston",
+    "price": 4290000,
+    "stock": 9,
+    "description": "RAM DDR5 tốc độ rất cao cho cấu hình Intel cao cấp và người thích ép xung.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "32GB (2x16GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR5" },
+      { "label": "Bus", "value": "7200MHz" },
+      { "label": "Profile", "value": "Intel XMP" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ADATA XPG Lancer Blade 32GB DDR5 6000",
+    "slug": "adata-xpg-lancer-blade-32gb-ddr5-6000",
+    "category": "RAM",
+    "brand": "ADATA",
+    "price": 3090000,
+    "stock": 16,
+    "description": "Kit RAM DDR5 thấp gọn, hợp case nhỏ và tản khí cỡ lớn.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "32GB (2x16GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR5" },
+      { "label": "Bus", "value": "6000MHz" },
+      { "label": "Chiều cao", "value": "Low profile" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Patriot Viper Steel 16GB DDR4 3600",
+    "slug": "patriot-viper-steel-16gb-ddr4-3600",
+    "category": "RAM",
+    "brand": "Patriot",
+    "price": 1190000,
+    "stock": 24,
+    "description": "RAM DDR4 16GB tốc độ tốt cho build phổ thông và máy eSports.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "16GB (2x8GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR4" },
+      { "label": "Bus", "value": "3600MHz" },
+      { "label": "Tản nhiệt", "value": "Nhôm" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Lexar Ares RGB 32GB DDR5 6400",
+    "slug": "lexar-ares-rgb-32gb-ddr5-6400",
+    "category": "RAM",
+    "brand": "Lexar",
+    "price": 2990000,
+    "stock": 13,
+    "description": "RAM DDR5 RGB cân bằng giữa giá, tốc độ và ngoại hình cho build gaming mới.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Dung lượng", "value": "32GB (2x16GB)" },
+      { "label": "Chuẩn RAM", "value": "DDR5" },
+      { "label": "Bus", "value": "6400MHz" },
+      { "label": "LED", "value": "RGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Lian Li Lancool 216",
+    "slug": "lian-li-lancool-216",
+    "category": "Case",
+    "brand": "Lian Li",
+    "price": 2390000,
+    "stock": 10,
+    "description": "Case mid tower airflow mạnh, hợp cấu hình GPU lớn và tản nhiệt khí cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "E-ATX / ATX / mATX" },
+      { "label": "GPU tối đa", "value": "392mm" },
+      { "label": "Tản CPU tối đa", "value": "180mm" },
+      { "label": "Quạt kèm theo", "value": "3 quạt" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "NZXT H5 Flow RGB",
+    "slug": "nzxt-h5-flow-rgb",
+    "category": "Case",
+    "brand": "NZXT",
+    "price": 2490000,
+    "stock": 8,
+    "description": "Case thiết kế tối giản, mặt trước thoáng khí và có sẵn quạt RGB.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "ATX / mATX / Mini-ITX" },
+      { "label": "GPU tối đa", "value": "365mm" },
+      { "label": "Radiator", "value": "Tối đa 280mm" },
+      { "label": "Quạt kèm theo", "value": "2 quạt RGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Corsair 4000D Airflow",
+    "slug": "corsair-4000d-airflow",
+    "category": "Case",
+    "brand": "Corsair",
+    "price": 2290000,
+    "stock": 14,
+    "description": "Case ATX phổ biến, đi dây gọn và có mặt trước dạng mesh cho airflow tốt.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "ATX / mATX / Mini-ITX" },
+      { "label": "GPU tối đa", "value": "360mm" },
+      { "label": "Tản CPU tối đa", "value": "170mm" },
+      { "label": "Khoang dây", "value": "25mm" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Fractal Design Pop Air RGB",
+    "slug": "fractal-design-pop-air-rgb",
+    "category": "Case",
+    "brand": "Fractal Design",
+    "price": 2190000,
+    "stock": 6,
+    "description": "Case airflow có thiết kế gọn và màu sắc hiện đại cho setup gaming sáng sủa.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "ATX / mATX / Mini-ITX" },
+      { "label": "GPU tối đa", "value": "405mm" },
+      { "label": "Tản CPU tối đa", "value": "170mm" },
+      { "label": "Quạt kèm theo", "value": "3 quạt RGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Cooler Master TD500 Mesh V2",
+    "slug": "cooler-master-td500-mesh-v2",
+    "category": "Case",
+    "brand": "Cooler Master",
+    "price": 2490000,
+    "stock": 9,
+    "description": "Case mesh kính cường lực với không gian rộng cho AIO và GPU dài.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "E-ATX / ATX / mATX" },
+      { "label": "GPU tối đa", "value": "410mm" },
+      { "label": "Radiator", "value": "Tối đa 360mm" },
+      { "label": "Quạt kèm theo", "value": "3 quạt ARGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Phanteks Eclipse G360A",
+    "slug": "phanteks-eclipse-g360a",
+    "category": "Case",
+    "brand": "Phanteks",
+    "price": 1990000,
+    "stock": 7,
+    "description": "Case ATX airflow tốt, có sẵn quạt ARGB và dễ lắp cho người mới build.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "ATX / mATX / Mini-ITX" },
+      { "label": "GPU tối đa", "value": "400mm" },
+      { "label": "Tản CPU tối đa", "value": "162mm" },
+      { "label": "Quạt kèm theo", "value": "3 quạt ARGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Montech Air 903 Max",
+    "slug": "montech-air-903-max",
+    "category": "Case",
+    "brand": "Montech",
+    "price": 1690000,
+    "stock": 16,
+    "description": "Case rộng, thoáng và giá tốt cho cấu hình gaming tầm trung.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "E-ATX / ATX / mATX" },
+      { "label": "GPU tối đa", "value": "400mm" },
+      { "label": "Radiator", "value": "Tối đa 360mm" },
+      { "label": "Quạt kèm theo", "value": "4 quạt" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "DeepCool CH560 Digital",
+    "slug": "deepcool-ch560-digital",
+    "category": "Case",
+    "brand": "DeepCool",
+    "price": 2390000,
+    "stock": 11,
+    "description": "Case airflow có màn hình hiển thị nhiệt độ, hợp setup thích theo dõi trạng thái máy.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "E-ATX / ATX / mATX" },
+      { "label": "GPU tối đa", "value": "380mm" },
+      { "label": "Tản CPU tối đa", "value": "175mm" },
+      { "label": "Màn hình", "value": "Hiển thị nhiệt độ" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASUS TUF Gaming GT502",
+    "slug": "asus-tuf-gaming-gt502",
+    "category": "Case",
+    "brand": "ASUS",
+    "price": 3990000,
+    "stock": 5,
+    "description": "Case dual chamber chắc chắn cho cấu hình cao cấp, đi dây đẹp và airflow tách khoang.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "ATX / mATX / Mini-ITX" },
+      { "label": "GPU tối đa", "value": "400mm" },
+      { "label": "Radiator", "value": "Tối đa 360mm" },
+      { "label": "Thiết kế", "value": "Dual chamber" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Hyte Y60",
+    "slug": "hyte-y60",
+    "category": "Case",
+    "brand": "Hyte",
+    "price": 4990000,
+    "stock": 4,
+    "description": "Case kính panorama dành cho build trưng bày, đi kèm riser dựng GPU.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "ATX / mATX / Mini-ITX" },
+      { "label": "GPU tối đa", "value": "375mm" },
+      { "label": "Radiator", "value": "Tối đa 280mm" },
+      { "label": "Dựng GPU", "value": "Riser PCIe 4.0" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Xigmatek Aquarius Plus",
+    "slug": "xigmatek-aquarius-plus",
+    "category": "Case",
+    "brand": "Xigmatek",
+    "price": 1590000,
+    "stock": 13,
+    "description": "Case kính cường lực giá tốt cho build RGB phổ thông và không gian lắp đặt rộng.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Mainboard", "value": "ATX / mATX / Mini-ITX" },
+      { "label": "GPU tối đa", "value": "320mm" },
+      { "label": "Tản CPU tối đa", "value": "160mm" },
+      { "label": "Thiết kế", "value": "Kính cường lực" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Thermalright Peerless Assassin 120 SE",
+    "slug": "thermalright-peerless-assassin-120-se",
+    "category": "Cooler",
+    "brand": "Thermalright",
+    "price": 990000,
+    "stock": 22,
+    "description": "Tản khí dual tower hiệu năng cao, giá dễ chịu cho Ryzen 5/Ryzen 7 và Core i5/i7.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "Tản khí dual tower" },
+      { "label": "Socket", "value": "AM4 / AM5 / LGA1700" },
+      { "label": "Chiều cao", "value": "155mm" },
+      { "label": "Quạt", "value": "2 x 120mm" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "DeepCool AK620 Digital",
+    "slug": "deepcool-ak620-digital",
+    "category": "Cooler",
+    "brand": "DeepCool",
+    "price": 1890000,
+    "stock": 12,
+    "description": "Tản khí mạnh có màn hình hiển thị nhiệt độ, hợp build gọn nhưng vẫn cần hiệu năng.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "Tản khí dual tower" },
+      { "label": "Socket", "value": "AM4 / AM5 / LGA1700" },
+      { "label": "Chiều cao", "value": "162mm" },
+      { "label": "Màn hình", "value": "Hiển thị nhiệt độ" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Cooler Master Hyper 212 Halo Black",
+    "slug": "cooler-master-hyper-212-halo-black",
+    "category": "Cooler",
+    "brand": "Cooler Master",
+    "price": 990000,
+    "stock": 18,
+    "description": "Tản khí phổ thông có ARGB, phù hợp CPU tầm trung và case kính.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "Tản khí single tower" },
+      { "label": "Socket", "value": "AM4 / AM5 / LGA1700" },
+      { "label": "Chiều cao", "value": "154mm" },
+      { "label": "LED", "value": "ARGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Noctua NH-D15 chromax.black",
+    "slug": "noctua-nh-d15-chromax-black",
+    "category": "Cooler",
+    "brand": "Noctua",
+    "price": 2990000,
+    "stock": 6,
+    "description": "Tản khí cao cấp nổi tiếng yên tĩnh, phù hợp máy làm việc và gaming lâu dài.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "Tản khí dual tower" },
+      { "label": "Socket", "value": "AM4 / AM5 / LGA1700" },
+      { "label": "Chiều cao", "value": "165mm" },
+      { "label": "Quạt", "value": "2 x 140mm" }
+    ],
+    "featured": true
+  },
+  {
+    "name": "Corsair iCUE H100i Elite Capellix XT",
+    "slug": "corsair-icue-h100i-elite-capellix-xt",
+    "category": "Cooler",
+    "brand": "Corsair",
+    "price": 3290000,
+    "stock": 7,
+    "description": "Tản nước AIO 240mm có RGB mạnh, hợp case mid tower và CPU hiệu năng cao.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "AIO" },
+      { "label": "Radiator", "value": "240mm" },
+      { "label": "Socket", "value": "AM4 / AM5 / LGA1700" },
+      { "label": "LED", "value": "RGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "NZXT Kraken 240 RGB",
+    "slug": "nzxt-kraken-240-rgb",
+    "category": "Cooler",
+    "brand": "NZXT",
+    "price": 3690000,
+    "stock": 5,
+    "description": "AIO 240mm có màn hình LCD nhỏ, phù hợp build gọn và đẹp.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "AIO" },
+      { "label": "Radiator", "value": "240mm" },
+      { "label": "Socket", "value": "AM4 / AM5 / LGA1700" },
+      { "label": "Màn hình", "value": "LCD" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Arctic Liquid Freezer III 360",
+    "slug": "arctic-liquid-freezer-iii-360",
+    "category": "Cooler",
+    "brand": "Arctic",
+    "price": 2990000,
+    "stock": 9,
+    "description": "AIO 360mm hiệu năng cao cho CPU nhiều nhân và workload nặng.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "AIO" },
+      { "label": "Radiator", "value": "360mm" },
+      { "label": "Socket", "value": "AM5 / LGA1700" },
+      { "label": "Quạt VRM", "value": "Có" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "DeepCool LS720 SE",
+    "slug": "deepcool-ls720-se",
+    "category": "Cooler",
+    "brand": "DeepCool",
+    "price": 2790000,
+    "stock": 8,
+    "description": "Tản nước AIO 360mm ARGB cho build gaming cần nhiệt độ ổn định.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "AIO" },
+      { "label": "Radiator", "value": "360mm" },
+      { "label": "Socket", "value": "AM4 / AM5 / LGA1700" },
+      { "label": "LED", "value": "ARGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ID-Cooling SE-224-XTS ARGB",
+    "slug": "id-cooling-se-224-xts-argb",
+    "category": "Cooler",
+    "brand": "ID-Cooling",
+    "price": 690000,
+    "stock": 20,
+    "description": "Tản khí nhỏ gọn có ARGB, phù hợp CPU phổ thông và case hẹp.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "Tản khí single tower" },
+      { "label": "Socket", "value": "AM4 / AM5 / LGA1700" },
+      { "label": "Chiều cao", "value": "151mm" },
+      { "label": "LED", "value": "ARGB" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "Thermalright Phantom Spirit 120 EVO",
+    "slug": "thermalright-phantom-spirit-120-evo",
+    "category": "Cooler",
+    "brand": "Thermalright",
+    "price": 1290000,
+    "stock": 15,
+    "description": "Tản khí dual tower mạnh cho CPU gaming hiện đại, cân bằng giữa giá và hiệu năng.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "Tản khí dual tower" },
+      { "label": "Socket", "value": "AM4 / AM5 / LGA1700" },
+      { "label": "Chiều cao", "value": "157mm" },
+      { "label": "Quạt", "value": "2 x 120mm" }
+    ],
+    "featured": false
+  },
+  {
+    "name": "ASUS ROG Ryujin III 360 ARGB",
+    "slug": "asus-rog-ryujin-iii-360-argb",
+    "category": "Cooler",
+    "brand": "ASUS",
+    "price": 7990000,
+    "stock": 3,
+    "description": "AIO flagship 360mm cho build cao cấp, có màn hình và quạt Noctua.",
+    "image": "/images/product-placeholder.svg",
+    "specs": [
+      { "label": "Loại", "value": "AIO" },
+      { "label": "Radiator", "value": "360mm" },
+      { "label": "Socket", "value": "AM5 / LGA1700" },
+      { "label": "Màn hình", "value": "LCD" }
+    ],
+    "featured": false
+  }
+]
