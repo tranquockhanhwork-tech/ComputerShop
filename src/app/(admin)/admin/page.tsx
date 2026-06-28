@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { getAdminOrders } from "@/features/orders/lib/adminOrderQueries";
 import { buildCategoriesFromProducts } from "@/features/products/data/categories";
 import { getAllProductsFromDatabase } from "@/features/products/lib/productQueries";
 import { formatCurrency } from "@/shared/lib/format";
@@ -17,6 +18,11 @@ const quickLinks = [
     href: "/admin/products",
   },
   {
+    title: "Yêu cầu đặt hàng",
+    description: "Xem yêu cầu mới và cập nhật trạng thái xử lý.",
+    href: "/admin/orders",
+  },
+  {
     title: "Mở trang cửa hàng",
     description: "Kiểm tra nhanh giao diện khách hàng sau khi chỉnh nội dung.",
     href: "/",
@@ -25,6 +31,10 @@ const quickLinks = [
 
 export default async function AdminDashboardPage() {
   const products = await getAllProductsFromDatabase();
+  const pendingOrders = await getAdminOrders({
+    status: "pending",
+    limit: 1,
+  });
   const categories = buildCategoriesFromProducts(products);
   const featuredProducts = products.filter((product) => product.featured);
   const lowStockProducts = products.filter((product) => product.stock <= 10);
@@ -35,11 +45,12 @@ export default async function AdminDashboardPage() {
 
   return (
     <div className="space-y-6">
-      <section className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+      <section className="grid gap-4 md:grid-cols-2 xl:grid-cols-5">
         <DashboardCard label="Tổng sản phẩm" value={String(products.length)} />
         <DashboardCard label="Danh mục" value={String(categories.length)} />
         <DashboardCard label="Sản phẩm nổi bật" value={String(featuredProducts.length)} />
         <DashboardCard label="Sắp hết hàng" value={String(lowStockProducts.length)} />
+        <DashboardCard label="Yêu cầu chờ xác nhận" value={String(pendingOrders.total)} />
       </section>
 
       <section className="grid gap-6 xl:grid-cols-[1fr_340px]">

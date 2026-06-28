@@ -1,4 +1,5 @@
 import type {
+  AdminOrder,
   CustomerOrder,
   OrderItem,
   OrderStatus,
@@ -26,11 +27,15 @@ export type OrderRecord = {
   shippingFee: number;
   grandTotal: number;
   status: OrderStatus;
+  adminNote?: string | null;
+  handledBy?: string | null;
+  confirmedAt?: Date | string | null;
+  cancelledAt?: Date | string | null;
   createdAt?: Date | string;
   updatedAt?: Date | string;
 };
 
-function serializeDate(value?: Date | string) {
+function serializeDate(value?: Date | string | null) {
   if (!value) {
     return undefined;
   }
@@ -63,5 +68,15 @@ export function serializeOrder(order: OrderRecord): CustomerOrder {
     status: order.status,
     createdAt: serializeDate(order.createdAt),
     updatedAt: serializeDate(order.updatedAt),
+  };
+}
+
+export function serializeAdminOrder(order: OrderRecord): AdminOrder {
+  return {
+    ...serializeOrder(order),
+    adminNote: order.adminNote ?? undefined,
+    handledBy: order.handledBy ?? undefined,
+    confirmedAt: serializeDate(order.confirmedAt),
+    cancelledAt: serializeDate(order.cancelledAt),
   };
 }

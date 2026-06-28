@@ -1,8 +1,11 @@
+import Link from "next/link";
+
 import { ProductsClientCatalog } from "@/features/products/components/ProductsClientCatalog";
 import {
   buildCategoriesFromProducts,
   getCategoryDisplayName,
 } from "@/features/products/data/categories";
+import type { ProductSortOption } from "@/features/products/lib/productFilters";
 import type { DatabaseProduct } from "@/shared/types/product";
 
 type ProductsServerSectionProps = {
@@ -10,6 +13,8 @@ type ProductsServerSectionProps = {
   products: DatabaseProduct[];
   selectedCategory?: string;
   selectedPage?: number;
+  initialSearchTerm?: string;
+  initialSortOption?: ProductSortOption;
 };
 
 export function ProductsServerSection({
@@ -17,6 +22,8 @@ export function ProductsServerSection({
   products,
   selectedCategory,
   selectedPage = 1,
+  initialSearchTerm = "",
+  initialSortOption = "newest",
 }: ProductsServerSectionProps) {
   const categories = buildCategoriesFromProducts(allProducts);
   const selectedCategoryLabel = selectedCategory
@@ -34,17 +41,25 @@ export function ProductsServerSection({
                 Kho hàng đang được cập nhật
               </h1>
               <p className="max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
-                Hiện chưa có sản phẩm nào để hiển thị. Khi dữ liệu được nạp,
-                khách hàng sẽ thấy đầy đủ giá bán, tồn kho và thông số nổi bật.
+                Hiện chưa có sản phẩm nào để hiển thị. Khi dữ liệu được cập nhật,
+                bạn sẽ thấy đầy đủ giá bán, tồn kho và thông số nổi bật tại đây.
               </p>
             </div>
 
             <div className="rounded-lg border border-white/10 bg-white/[0.04] p-5">
-              <p className="text-sm text-slate-400">Gợi ý vận hành</p>
+              <p className="text-sm text-slate-400">Trạng thái cửa hàng</p>
               <p className="mt-2 text-base leading-7 text-white">
-                Nạp danh sách sản phẩm mẫu hoặc thêm sản phẩm mới qua API để
-                storefront sẵn sàng nhận đơn.
+                NovaGear đang chuẩn bị danh sách sản phẩm. Bạn có thể quay lại
+                trang chủ hoặc kiểm tra giỏ hàng nếu đã lưu sản phẩm trước đó.
               </p>
+              <div className="mt-5 flex flex-col gap-3 sm:flex-row">
+                <Link href="/" className="btn-primary">
+                  Về trang chủ
+                </Link>
+                <Link href="/cart" className="btn-secondary">
+                  Xem giỏ hàng
+                </Link>
+              </div>
             </div>
           </div>
         </section>
@@ -59,6 +74,8 @@ export function ProductsServerSection({
       initialProducts={products}
       initialSelectedCategory={selectedCategoryLabel}
       initialPage={selectedPage}
+      initialSearchTerm={initialSearchTerm}
+      initialSortOption={initialSortOption}
     />
   );
 }

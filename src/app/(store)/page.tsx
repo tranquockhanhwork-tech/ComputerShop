@@ -24,7 +24,7 @@ export default async function HomePage() {
           </div>
           <p className="section-copy">
             Từ PC lắp sẵn đến GPU, CPU, SSD và màn hình, mỗi danh mục được mô tả
-            rõ để bạn chọn nhanh hơn trên mobile lẫn desktop.
+            rõ để bạn chọn nhanh hơn trên điện thoại lẫn máy tính.
           </p>
         </div>
 
@@ -39,7 +39,7 @@ export default async function HomePage() {
           </div>
           <p className="section-copy">
             Các lựa chọn đang được quan tâm cho gaming, học tập, làm việc sáng tạo
-            và nâng cấp hệ thống.
+            và nâng cấp hệ thống tại NovaGear.
           </p>
         </div>
 

@@ -104,11 +104,29 @@ const orderSchema = new Schema(
       default: "pending",
       required: true,
     },
+    adminNote: {
+      type: String,
+      trim: true,
+      maxlength: 500,
+    },
+    handledBy: {
+      type: String,
+      trim: true,
+      maxlength: 120,
+    },
+    confirmedAt: {
+      type: Date,
+    },
+    cancelledAt: {
+      type: Date,
+    },
   },
   {
     timestamps: true,
   },
 );
+
+orderSchema.index({ status: 1, createdAt: -1 });
 
 export type OrderDocument = InferSchemaType<typeof orderSchema>;
 

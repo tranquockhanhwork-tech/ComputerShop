@@ -64,7 +64,7 @@ export function LoginForm({ redirectTo }: LoginFormProps) {
         </span>
         <div>
           <p className="text-lg font-semibold text-white">NovaGear</p>
-          <p className="text-xs uppercase text-slate-500">Customer account</p>
+          <p className="text-xs uppercase text-slate-500">Tài khoản khách hàng</p>
         </div>
       </div>
 
@@ -74,7 +74,8 @@ export function LoginForm({ redirectTo }: LoginFormProps) {
           Mừng bạn quay lại
         </h1>
         <p className="text-sm leading-7 text-slate-300">
-          Tiếp tục với tài khoản khách hàng để xem thông tin cá nhân và chuẩn bị cho các bước mua sắm tiếp theo.
+          Đăng nhập để xem lịch sử yêu cầu đặt hàng, quay lại giỏ hàng và theo
+          dõi thông tin tài khoản của bạn.
         </p>
       </div>
 

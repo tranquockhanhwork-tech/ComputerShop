@@ -63,13 +63,13 @@ export default async function LoginPage({ searchParams }: LoginPageProps) {
           <div className="max-w-xl space-y-6">
             <div className="space-y-4">
               <p className="text-sm font-semibold uppercase text-teal-100">
-                Cấu hình, giỏ hàng và tài khoản trong một nơi
+                Cấu hình, giỏ hàng và yêu cầu đặt hàng trong một nơi
               </p>
               <h2 className="text-4xl font-semibold leading-tight text-white sm:text-5xl">
-                Mua sắm thiết bị công nghệ gọn hơn từ lần đăng nhập đầu tiên.
+                Theo dõi việc mua sắm gọn hơn từ lần đăng nhập đầu tiên.
               </h2>
               <p className="max-w-lg text-sm leading-7 text-slate-300 sm:text-base">
-                Tài khoản khách hàng giúp chuẩn bị cho lịch sử đơn hàng, địa chỉ giao hàng
+                Tài khoản khách hàng giúp lưu lịch sử yêu cầu đặt hàng, giỏ hàng
                 và các lần tư vấn cấu hình sau này.
               </p>
             </div>

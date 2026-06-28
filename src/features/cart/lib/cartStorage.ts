@@ -47,6 +47,10 @@ export function readStoredCart() {
   }
 }
 
+export function getStoredCartItemCount() {
+  return readStoredCart().reduce((sum, item) => sum + item.quantity, 0);
+}
+
 export function writeStoredCart(items: StoredCartItem[]) {
   window.localStorage.setItem(cartStorageKey, JSON.stringify(items));
   window.dispatchEvent(new Event("novagear-cart-change"));

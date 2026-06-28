@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 
 import {
+  getConfiguredAdminUsername,
   isAdminRequestSessionValid,
   safeStringEquals,
 } from "@/lib/adminSession";
@@ -44,4 +45,12 @@ export function requireAdminRequest(request: Request) {
   }
 
   return null;
+}
+
+export function getAdminRequestActor(request: Request) {
+  if (isAdminRequestSessionValid(request)) {
+    return getConfiguredAdminUsername();
+  }
+
+  return "admin-api-token";
 }

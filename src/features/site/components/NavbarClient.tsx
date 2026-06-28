@@ -2,8 +2,10 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 
 import { UserLogoutButton } from "@/features/auth/components/UserLogoutButton";
+import { getStoredCartItemCount } from "@/features/cart/lib/cartStorage";
 import { categoryDefinitions } from "@/features/products/data/categories";
 import { navigationLinks } from "@/features/site/data/siteContent";
 import type { CurrentUser } from "@/lib/userSession";
@@ -47,9 +49,25 @@ function getNavLinkClass(isActive: boolean) {
 
 export function NavbarClient({ currentUser }: NavbarClientProps) {
   const pathname = usePathname();
+  const [cartItemCount, setCartItemCount] = useState(0);
   const isLoginActive = isActivePath(pathname, "/login");
   const isCartActive = isActivePath(pathname, "/cart");
   const isAccountActive = isActivePath(pathname, "/account");
+
+  useEffect(() => {
+    function syncCartItemCount() {
+      setCartItemCount(getStoredCartItemCount());
+    }
+
+    syncCartItemCount();
+    window.addEventListener("storage", syncCartItemCount);
+    window.addEventListener("novagear-cart-change", syncCartItemCount);
+
+    return () => {
+      window.removeEventListener("storage", syncCartItemCount);
+      window.removeEventListener("novagear-cart-change", syncCartItemCount);
+    };
+  }, []);
 
   return (
     <header className="sticky top-0 z-30 bg-[#090b0d]/70 pt-5 backdrop-blur-xl">
@@ -139,6 +157,14 @@ export function NavbarClient({ currentUser }: NavbarClientProps) {
                   <path d="M18 20h.01" />
                 </svg>
                 Giỏ hàng
+                {cartItemCount > 0 ? (
+                  <span
+                    aria-label={`${cartItemCount} sản phẩm trong giỏ`}
+                    className="ml-1 inline-flex h-6 min-w-6 items-center justify-center rounded-lg bg-teal-300 px-2 text-xs font-bold text-zinc-950"
+                  >
+                    {cartItemCount > 99 ? "99+" : cartItemCount}
+                  </span>
+                ) : null}
               </Link>
 
               {!currentUser ? (

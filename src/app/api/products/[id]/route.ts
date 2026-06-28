@@ -1,25 +1,13 @@
 import { NextResponse } from "next/server";
-import mongoose from "mongoose";
 
-import { connectToDatabase } from "@/lib/mongodb";
+import {
+  deleteProductForApi,
+  getProductApiErrorMessage,
+  getProductForApi,
+  isValidProductObjectId,
+  updateProductForApi,
+} from "@/features/products/lib/productApi";
 import { requireAdminRequest } from "@/lib/adminAuth";
-import Product from "@/models/Product";
-
-type ProductRequestBody = {
-  name: string;
-  slug: string;
-  category: string;
-  brand: string;
-  price: number;
-  stock: number;
-  description: string;
-  image: string;
-  specs?: Array<{
-    label: string;
-    value: string;
-  }>;
-  featured?: boolean;
-};
 
 type RouteContext = {
   params: Promise<{
@@ -27,65 +15,10 @@ type RouteContext = {
   }>;
 };
 
-function createProductData(body: ProductRequestBody) {
-  return {
-    name: body.name,
-    slug: body.slug,
-    category: body.category,
-    brand: body.brand,
-    price: body.price,
-    stock: body.stock,
-    description: body.description,
-    image: body.image,
-    specs: body.specs ?? [],
-    featured: body.featured ?? false,
-  };
-}
-
-function getErrorMessage(error: unknown) {
-  if (error instanceof mongoose.Error.ValidationError) {
-    return "Du lieu gui len khong hop le.";
-  }
-
-  if (error instanceof mongoose.Error.CastError) {
-    return "ID hoac du lieu khong hop le.";
-  }
-
-  if (
-    typeof error === "object" &&
-    error !== null &&
-    "code" in error &&
-    error.code === 11000
-  ) {
-    return "Slug da ton tai. Hay dung slug khac.";
-  }
-
-  if (error instanceof Error) {
-    return error.message;
-  }
-
-  return "Da xay ra loi khong xac dinh.";
-}
-
-function isValidObjectId(id: string) {
-  return mongoose.Types.ObjectId.isValid(id);
-}
-
 export async function GET(_request: Request, { params }: RouteContext) {
   try {
     const { id } = await params;
-
-    await connectToDatabase();
-
-    let product = null;
-
-    if (isValidObjectId(id)) {
-      product = await Product.findById(id).lean();
-    }
-
-    if (!product) {
-      product = await Product.findOne({ slug: id }).lean();
-    }
+    const product = await getProductForApi(id);
 
     if (!product) {
       return NextResponse.json(
@@ -108,7 +41,7 @@ export async function GET(_request: Request, { params }: RouteContext) {
     return NextResponse.json(
       {
         success: false,
-        message: getErrorMessage(error),
+        message: getProductApiErrorMessage(error),
       },
       { status: 500 },
     );
@@ -125,7 +58,7 @@ export async function PUT(request: Request, { params }: RouteContext) {
 
     const { id } = await params;
 
-    if (!isValidObjectId(id)) {
+    if (!isValidProductObjectId(id)) {
       return NextResponse.json(
         {
           success: false,
@@ -135,14 +68,8 @@ export async function PUT(request: Request, { params }: RouteContext) {
       );
     }
 
-    const body = (await request.json()) as ProductRequestBody;
-
-    await connectToDatabase();
-
-    const updatedProduct = await Product.findByIdAndUpdate(id, createProductData(body), {
-      new: true,
-      runValidators: true,
-    });
+    const body = await request.json();
+    const updatedProduct = await updateProductForApi(id, body);
 
     if (!updatedProduct) {
       return NextResponse.json(
@@ -166,7 +93,7 @@ export async function PUT(request: Request, { params }: RouteContext) {
     return NextResponse.json(
       {
         success: false,
-        message: getErrorMessage(error),
+        message: getProductApiErrorMessage(error),
       },
       { status: 400 },
     );
@@ -183,7 +110,7 @@ export async function DELETE(request: Request, { params }: RouteContext) {
 
     const { id } = await params;
 
-    if (!isValidObjectId(id)) {
+    if (!isValidProductObjectId(id)) {
       return NextResponse.json(
         {
           success: false,
@@ -193,9 +120,7 @@ export async function DELETE(request: Request, { params }: RouteContext) {
       );
     }
 
-    await connectToDatabase();
-
-    const deletedProduct = await Product.findByIdAndDelete(id);
+    const deletedProduct = await deleteProductForApi(id);
 
     if (!deletedProduct) {
       return NextResponse.json(
@@ -219,7 +144,7 @@ export async function DELETE(request: Request, { params }: RouteContext) {
     return NextResponse.json(
       {
         success: false,
-        message: getErrorMessage(error),
+        message: getProductApiErrorMessage(error),
       },
       { status: 500 },
     );

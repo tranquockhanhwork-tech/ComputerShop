@@ -1,7 +1,7 @@
 export const bannerStats = [
   { value: "500+", label: "Cấu hình đã tư vấn" },
-  { value: "2h", label: "Phản hồi báo giá" },
-  { value: "36T", label: "Bảo hành rõ ràng" },
+  { value: "2h", label: "Phản hồi tư vấn" },
+  { value: "36T", label: "Bảo hành minh bạch" },
 ];
 
 export const bannerFeatureChips = [
@@ -38,9 +38,9 @@ export const bannerContent = {
   eyebrow: "Cửa hàng máy tính chuyên dụng",
   title: "Chọn đúng cấu hình, nâng cấp đúng linh kiện",
   description:
-    "NovaGear giúp bạn tìm PC, laptop và linh kiện phù hợp nhu cầu thật, có thông số dễ hiểu, tồn kho rõ ràng và tư vấn trước khi chốt đơn.",
+    "NovaGear giúp bạn tìm PC, laptop và linh kiện phù hợp nhu cầu thật, có thông số dễ hiểu, tồn kho rõ ràng và tư vấn trước khi gửi yêu cầu đặt hàng.",
   primaryAction: {
-    label: "Mua linh kiện",
+    label: "Xem sản phẩm",
     href: "/products",
   },
   secondaryAction: {

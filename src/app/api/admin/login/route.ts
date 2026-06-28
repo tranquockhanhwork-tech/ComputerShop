@@ -7,6 +7,7 @@ import {
   getSafeAdminRedirectPath,
   validateAdminCredentials,
 } from "@/lib/adminSession";
+import { checkRateLimit } from "@/lib/rateLimit";
 
 type LoginRequestBody = {
   username?: unknown;
@@ -20,6 +21,16 @@ function getLoginBodyValue(value: unknown) {
 
 export async function POST(request: Request) {
   try {
+    const rateLimitResponse = checkRateLimit(request, {
+      keyPrefix: "admin-login",
+      limit: 5,
+      windowMs: 60 * 1000,
+    });
+
+    if (rateLimitResponse) {
+      return rateLimitResponse;
+    }
+
     const body = (await request.json()) as LoginRequestBody;
     const username = getLoginBodyValue(body.username);
     const password = getLoginBodyValue(body.password);

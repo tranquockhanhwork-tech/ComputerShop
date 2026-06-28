@@ -95,26 +95,35 @@ export function ProductDetailServerSection({
                   href="/products"
                   className="btn-secondary"
                 >
-                  Xem thêm sản phẩm
+                  Xem sản phẩm khác
                 </Link>
               </div>
             </div>
 
             <div className="panel-soft p-6 sm:p-8">
               <h2 className="text-xl font-semibold text-white">Thông số nổi bật</h2>
-              <div className="mt-5 grid gap-4 sm:grid-cols-2">
-                {product.specs.map((spec) => (
-                  <div
-                    key={`${spec.label}-${spec.value}`}
-                    className="rounded-lg border border-white/10 bg-white/[0.03] p-4"
-                  >
-                    <p className="text-xs uppercase text-slate-500">
-                      {spec.label}
-                    </p>
-                    <p className="mt-2 text-sm font-medium text-white">{spec.value}</p>
-                  </div>
-                ))}
-              </div>
+              {product.specs.length > 0 ? (
+                <div className="mt-5 grid gap-4 sm:grid-cols-2">
+                  {product.specs.map((spec) => (
+                    <div
+                      key={`${spec.label}-${spec.value}`}
+                      className="rounded-lg border border-white/10 bg-white/[0.03] p-4"
+                    >
+                      <p className="text-xs uppercase text-slate-500">
+                        {spec.label}
+                      </p>
+                      <p className="mt-2 text-sm font-medium text-white">{spec.value}</p>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="mt-5 rounded-lg border border-white/10 bg-white/[0.03] p-4">
+                  <p className="text-sm leading-7 text-slate-300">
+                    Thông số chi tiết đang được cập nhật. Bạn vẫn có thể gửi yêu
+                    cầu đặt hàng để NovaGear tư vấn thêm trước khi xác nhận.
+                  </p>
+                </div>
+              )}
             </div>
           </div>
         </div>

@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 
 import { connectToDatabase } from "@/lib/mongodb";
 import { verifyPassword } from "@/lib/password";
+import { checkRateLimit } from "@/lib/rateLimit";
 import {
   createUserSessionValue,
   getSafeUserRedirectPath,
@@ -22,6 +23,16 @@ function getBodyString(value: unknown) {
 
 export async function POST(request: Request) {
   try {
+    const rateLimitResponse = checkRateLimit(request, {
+      keyPrefix: "auth-login",
+      limit: 10,
+      windowMs: 60 * 1000,
+    });
+
+    if (rateLimitResponse) {
+      return rateLimitResponse;
+    }
+
     const body = (await request.json()) as LoginRequestBody;
     const email = getBodyString(body.email).toLowerCase();
     const password = getBodyString(body.password);

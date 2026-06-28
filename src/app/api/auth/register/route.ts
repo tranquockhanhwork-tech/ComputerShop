@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 
 import { connectToDatabase } from "@/lib/mongodb";
 import { hashPassword } from "@/lib/password";
+import { checkRateLimit } from "@/lib/rateLimit";
 import {
   createUserSessionValue,
   getSafeUserRedirectPath,
@@ -44,6 +45,16 @@ function getErrorMessage(error: unknown) {
 
 export async function POST(request: Request) {
   try {
+    const rateLimitResponse = checkRateLimit(request, {
+      keyPrefix: "auth-register",
+      limit: 5,
+      windowMs: 60 * 1000,
+    });
+
+    if (rateLimitResponse) {
+      return rateLimitResponse;
+    }
+
     const body = (await request.json()) as RegisterRequestBody;
     const name = getBodyString(body.name);
     const email = getBodyString(body.email).toLowerCase();

@@ -1,10 +1,11 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 
 import { ProductCard } from "@/features/products/components/ProductCard";
 import { ProductsFilterSidebar } from "@/features/products/components/ProductsFilterSidebar";
 import { normalizeCategoryValue } from "@/features/products/lib/categoryUtils";
+import type { ProductSortOption } from "@/features/products/lib/productFilters";
 import type {
   CategorySummary,
   DatabaseProduct,
@@ -18,12 +19,26 @@ type ProductsClientCatalogProps = {
   initialProducts: DatabaseProduct[];
   initialSelectedCategory?: string;
   initialPage?: number;
+  initialSearchTerm?: string;
+  initialSortOption?: ProductSortOption;
 };
 
 type LoadProductsOptions = {
   page?: number;
   syncUrl?: boolean;
+  searchTerm?: string;
+  sortOption?: ProductSortOption;
 };
+
+const productSortOptions: Array<{
+  value: ProductSortOption;
+  label: string;
+}> = [
+  { value: "newest", label: "Mới nhất" },
+  { value: "featured", label: "Nổi bật" },
+  { value: "price-asc", label: "Giá tăng dần" },
+  { value: "price-desc", label: "Giá giảm dần" },
+];
 
 function getCategoryLabel(
   categories: CategorySummary[],
@@ -42,23 +57,48 @@ function getCategoryLabel(
   );
 }
 
-function buildProductsApiUrl(category?: string) {
-  if (!category) {
-    return "/api/products";
-  }
-
-  const params = new URLSearchParams({
-    category,
-  });
-
-  return `/api/products?${params.toString()}`;
-}
-
-function buildProductsUrl(category?: string, page = 1) {
+function buildProductsApiUrl(
+  category?: string,
+  searchTerm = "",
+  sortOption: ProductSortOption = "newest",
+) {
   const params = new URLSearchParams();
 
   if (category) {
     params.set("category", category);
+  }
+
+  if (searchTerm) {
+    params.set("search", searchTerm);
+  }
+
+  if (sortOption !== "newest") {
+    params.set("sort", sortOption);
+  }
+
+  const queryString = params.toString();
+
+  return queryString ? `/api/products?${queryString}` : "/api/products";
+}
+
+function buildProductsUrl(
+  category?: string,
+  page = 1,
+  searchTerm = "",
+  sortOption: ProductSortOption = "newest",
+) {
+  const params = new URLSearchParams();
+
+  if (category) {
+    params.set("category", category);
+  }
+
+  if (searchTerm) {
+    params.set("search", searchTerm);
+  }
+
+  if (sortOption !== "newest") {
+    params.set("sort", sortOption);
   }
 
   if (page > 1) {
@@ -84,6 +124,21 @@ function getPageFromUrl() {
   return Number.isFinite(page) && page > 0 ? Math.floor(page) : 1;
 }
 
+function getSearchFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+
+  return params.get("search")?.trim() ?? "";
+}
+
+function getSortFromUrl(): ProductSortOption {
+  const params = new URLSearchParams(window.location.search);
+  const sort = params.get("sort");
+
+  return productSortOptions.some((option) => option.value === sort)
+    ? (sort as ProductSortOption)
+    : "newest";
+}
+
 function getErrorMessage(error: unknown) {
   if (error instanceof Error) {
     return error.message;
@@ -92,15 +147,54 @@ function getErrorMessage(error: unknown) {
   return "Không thể tải danh sách sản phẩm.";
 }
 
+function getEmptyProductsTitle(searchTerm: string, categoryLabel?: string) {
+  if (searchTerm && categoryLabel) {
+    return "Không tìm thấy sản phẩm trong danh mục này";
+  }
+
+  if (searchTerm) {
+    return "Không tìm thấy sản phẩm phù hợp";
+  }
+
+  if (categoryLabel) {
+    return "Danh mục này chưa có sản phẩm";
+  }
+
+  return "Chưa có sản phẩm phù hợp";
+}
+
+function getEmptyProductsDescription(searchTerm: string, categoryLabel?: string) {
+  if (searchTerm && categoryLabel) {
+    return `Chưa có sản phẩm nào trong danh mục ${categoryLabel} khớp với từ khóa "${searchTerm}". Bạn có thể xóa tìm kiếm hoặc chọn danh mục khác.`;
+  }
+
+  if (searchTerm) {
+    return `Chưa có sản phẩm nào khớp với từ khóa "${searchTerm}". Hãy thử tên sản phẩm, dòng linh kiện hoặc thương hiệu khác.`;
+  }
+
+  if (categoryLabel) {
+    return `NovaGear chưa có sản phẩm khả dụng trong danh mục ${categoryLabel}. Bạn có thể xem toàn bộ cửa hàng hoặc quay lại sau.`;
+  }
+
+  return "Bạn có thể chọn danh mục khác ở thanh bên hoặc quay về toàn bộ sản phẩm.";
+}
+
 export function ProductsClientCatalog({
   categories,
   initialProducts,
   initialSelectedCategory,
   initialPage = 1,
+  initialSearchTerm = "",
+  initialSortOption = "newest",
 }: ProductsClientCatalogProps) {
   const [products, setProducts] = useState(initialProducts);
   const [selectedCategory, setSelectedCategory] = useState(
     initialSelectedCategory,
+  );
+  const [searchTerm, setSearchTerm] = useState(initialSearchTerm);
+  const [pendingSearchTerm, setPendingSearchTerm] = useState(initialSearchTerm);
+  const [sortOption, setSortOption] = useState<ProductSortOption>(
+    initialSortOption,
   );
   const [currentPage, setCurrentPage] = useState(initialPage);
   const [isLoading, setIsLoading] = useState(false);
@@ -127,6 +221,8 @@ export function ProductsClientCatalog({
     async (category?: string, options: LoadProductsOptions = {}) => {
       const shouldSyncUrl = options.syncUrl ?? true;
       const nextPage = options.page ?? 1;
+      const nextSearchTerm = options.searchTerm ?? searchTerm;
+      const nextSortOption = options.sortOption ?? sortOption;
 
       abortControllerRef.current?.abort();
 
@@ -138,19 +234,29 @@ export function ProductsClientCatalog({
       setIsLoading(true);
       setErrorMessage(undefined);
       setSelectedCategory(category);
+      setSearchTerm(nextSearchTerm);
+      setPendingSearchTerm(nextSearchTerm);
+      setSortOption(nextSortOption);
       setCurrentPage(nextPage);
 
       if (shouldSyncUrl) {
-        window.history.pushState(null, "", buildProductsUrl(category, nextPage));
+        window.history.pushState(
+          null,
+          "",
+          buildProductsUrl(category, nextPage, nextSearchTerm, nextSortOption),
+        );
       }
 
       try {
-        const response = await fetch(buildProductsApiUrl(category), {
-          signal: abortController.signal,
-          headers: {
-            Accept: "application/json",
+        const response = await fetch(
+          buildProductsApiUrl(category, nextSearchTerm, nextSortOption),
+          {
+            signal: abortController.signal,
+            headers: {
+              Accept: "application/json",
+            },
           },
-        });
+        );
 
         const result = (await response.json()) as ProductsApiResponse;
 
@@ -176,7 +282,7 @@ export function ProductsClientCatalog({
         }
       }
     },
-    [],
+    [searchTerm, sortOption],
   );
 
   useEffect(() => {
@@ -184,10 +290,19 @@ export function ProductsClientCatalog({
     requestIdRef.current += 1;
     setProducts(initialProducts);
     setSelectedCategory(initialSelectedCategory);
+    setSearchTerm(initialSearchTerm);
+    setPendingSearchTerm(initialSearchTerm);
+    setSortOption(initialSortOption);
     setCurrentPage(initialPage);
     setErrorMessage(undefined);
     setIsLoading(false);
-  }, [initialPage, initialProducts, initialSelectedCategory]);
+  }, [
+    initialPage,
+    initialProducts,
+    initialSearchTerm,
+    initialSelectedCategory,
+    initialSortOption,
+  ]);
 
   useEffect(() => {
     if (currentPage > totalPages) {
@@ -199,6 +314,8 @@ export function ProductsClientCatalog({
     function handlePopState() {
       void loadProducts(getCategoryFromUrl(), {
         page: getPageFromUrl(),
+        searchTerm: getSearchFromUrl(),
+        sortOption: getSortFromUrl(),
         syncUrl: false,
       });
     }
@@ -215,10 +332,30 @@ export function ProductsClientCatalog({
     const nextPage = Math.min(Math.max(1, page), totalPages);
 
     setCurrentPage(nextPage);
-    window.history.pushState(null, "", buildProductsUrl(selectedCategory, nextPage));
+    window.history.pushState(
+      null,
+      "",
+      buildProductsUrl(selectedCategory, nextPage, searchTerm, sortOption),
+    );
     document.getElementById("products-result")?.scrollIntoView({
       behavior: "smooth",
       block: "start",
+    });
+  }
+
+  function handleSearchSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+
+    void loadProducts(selectedCategory, {
+      searchTerm: pendingSearchTerm.trim(),
+      sortOption,
+    });
+  }
+
+  function handleSortChange(nextSortOption: ProductSortOption) {
+    void loadProducts(selectedCategory, {
+      searchTerm,
+      sortOption: nextSortOption,
     });
   }
 
@@ -264,6 +401,69 @@ export function ProductsClientCatalog({
         />
 
         <div className="space-y-6">
+          <form
+            onSubmit={handleSearchSubmit}
+            className="grid gap-4 rounded-lg border border-white/10 bg-white/[0.03] p-5 lg:grid-cols-[minmax(0,1fr)_220px_auto]"
+          >
+            <label className="space-y-2">
+              <span className="text-sm font-semibold text-slate-300">
+                Tìm theo tên hoặc thương hiệu
+              </span>
+              <input
+                type="search"
+                value={pendingSearchTerm}
+                onChange={(event) => setPendingSearchTerm(event.target.value)}
+                placeholder="Ví dụ: Asus, RTX, Ryzen..."
+                className="h-12 w-full rounded-lg border border-white/10 bg-white/[0.04] px-4 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-teal-300/40"
+              />
+            </label>
+
+            <label className="space-y-2">
+              <span className="text-sm font-semibold text-slate-300">
+                Sắp xếp
+              </span>
+              <select
+                value={sortOption}
+                onChange={(event) =>
+                  handleSortChange(event.target.value as ProductSortOption)
+                }
+                disabled={isLoading}
+                className="h-12 w-full rounded-lg border border-white/10 bg-[#11151a] px-4 text-sm text-white outline-none transition focus:border-teal-300/40 disabled:cursor-wait disabled:opacity-70"
+              >
+                {productSortOptions.map((option) => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
+                  </option>
+                ))}
+              </select>
+            </label>
+
+            <div className="flex items-end gap-3">
+              <button
+                type="submit"
+                disabled={isLoading}
+                className="btn-primary h-12 px-5 disabled:cursor-wait disabled:opacity-70"
+              >
+                Tìm kiếm
+              </button>
+              {searchTerm ? (
+                <button
+                  type="button"
+                  onClick={() =>
+                    void loadProducts(selectedCategory, {
+                      searchTerm: "",
+                      sortOption,
+                    })
+                  }
+                  disabled={isLoading}
+                  className="btn-secondary h-12 px-5 disabled:cursor-wait disabled:opacity-70"
+                >
+                  Xóa
+                </button>
+              ) : null}
+            </div>
+          </form>
+
           <div className="flex flex-col gap-3 rounded-lg border border-white/10 bg-white/[0.03] p-5 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <p className="text-sm font-semibold uppercase text-slate-400">
@@ -282,11 +482,21 @@ export function ProductsClientCatalog({
             </div>
 
             {selectedCategoryLabel ? (
-              <span className="status-pill">
-                Danh mục: {selectedCategoryLabel}
-              </span>
+              <div className="flex flex-wrap gap-2 sm:justify-end">
+                <span className="status-pill">
+                  Danh mục: {selectedCategoryLabel}
+                </span>
+                {searchTerm ? (
+                  <span className="status-pill">Tìm: {searchTerm}</span>
+                ) : null}
+              </div>
             ) : (
-              <span className="status-pill">Đang xem toàn bộ cửa hàng</span>
+              <div className="flex flex-wrap gap-2 sm:justify-end">
+                <span className="status-pill">Đang xem toàn bộ cửa hàng</span>
+                {searchTerm ? (
+                  <span className="status-pill">Tìm: {searchTerm}</span>
+                ) : null}
+              </div>
             )}
           </div>
 
@@ -300,7 +510,12 @@ export function ProductsClientCatalog({
               </p>
               <button
                 type="button"
-                onClick={() => void loadProducts(selectedCategory)}
+                onClick={() =>
+                  void loadProducts(selectedCategory, {
+                    searchTerm,
+                    sortOption,
+                  })
+                }
                 className="btn-primary mt-6"
               >
                 Thử lại
@@ -309,15 +524,19 @@ export function ProductsClientCatalog({
           ) : products.length === 0 ? (
             <div className="panel-soft p-8 text-center">
               <p className="text-lg font-semibold text-white">
-                Chưa có sản phẩm phù hợp với bộ lọc này
+                {getEmptyProductsTitle(searchTerm, selectedCategoryLabel)}
               </p>
               <p className="mt-3 text-sm leading-7 text-slate-300">
-                Bạn có thể chọn danh mục khác ở thanh bên hoặc quay về toàn bộ
-                sản phẩm.
+                {getEmptyProductsDescription(searchTerm, selectedCategoryLabel)}
               </p>
               <button
                 type="button"
-                onClick={() => void loadProducts()}
+                onClick={() =>
+                  void loadProducts(undefined, {
+                    searchTerm: "",
+                    sortOption: "newest",
+                  })
+                }
                 className="btn-primary mt-6"
               >
                 Xem tất cả sản phẩm

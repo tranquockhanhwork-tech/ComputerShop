@@ -71,7 +71,8 @@ export function RegisterForm({ redirectTo }: RegisterFormProps) {
         <span className="eyebrow">Khách hàng mới</span>
         <h1 className="text-4xl font-semibold text-white">Đăng ký</h1>
         <p className="text-sm leading-7 text-slate-300">
-          Tạo tài khoản để mua sắm, nhận tư vấn và quay lại giỏ hàng thuận tiện hơn.
+          Tạo tài khoản để gửi yêu cầu đặt hàng, nhận tư vấn cấu hình và theo
+          dõi lịch sử mua sắm thuận tiện hơn.
         </p>
       </div>
 

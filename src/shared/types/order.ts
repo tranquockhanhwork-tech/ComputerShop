@@ -24,6 +24,13 @@ export type CustomerOrder = {
   updatedAt?: string;
 };
 
+export type AdminOrder = CustomerOrder & {
+  adminNote?: string;
+  handledBy?: string;
+  confirmedAt?: string;
+  cancelledAt?: string;
+};
+
 export type OrdersApiResponse = {
   success: boolean;
   count?: number;

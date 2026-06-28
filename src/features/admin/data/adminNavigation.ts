@@ -10,6 +10,11 @@ export const adminNavigation = [
     description: "Theo dõi tồn kho và danh sách sản phẩm.",
   },
   {
+    label: "Yêu cầu đặt hàng",
+    href: "/admin/orders",
+    description: "Xác nhận, hủy và theo dõi yêu cầu từ khách hàng.",
+  },
+  {
     label: "Ra cửa hàng",
     href: "/",
     description: "Quay lại giao diện khách hàng.",
